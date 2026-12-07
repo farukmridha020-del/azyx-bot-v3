@@ -16,7 +16,7 @@
     },
     {
         "name": "fr",
-        "value": "0AsRg5otLn25ASrlC.AWc_s9H89AZqEnVyLblXyC-XjqqsfZzVmjTRKV1z6Kyhq-ekS9Q.BrF0Kj..AAA.0.0.BrF0aW.AWchICXrcuJN5mIY7nHcH6f4l3c",
+        "value": "0AsRg5otLn25ASrlC.AWdV6OfxNqGe3aB0NrOQJg7bsGn3SYFBAQTP2SsrFKSopG-K2N0.BrF0Kj..AAA.0.0.BrF0ek.AWeR1xdTo6bx2U1jAJmTKzc92Dw",
         "domain": ".facebook.com",
         "hostOnly": false,
         "path": "/",
@@ -26,7 +26,7 @@
         "session": false,
         "firstPartyDomain": "",
         "partitionKey": null,
-        "expirationDate": 1804463509.654,
+        "expirationDate": 1804463779.254,
         "storeId": null
     },
     {
@@ -41,7 +41,7 @@
         "session": false,
         "firstPartyDomain": "",
         "partitionKey": null,
-        "expirationDate": 1801871510,
+        "expirationDate": 1801871780,
         "storeId": null
     },
     {
@@ -61,7 +61,7 @@
     },
     {
         "name": "fbl_st",
-        "value": "101625667%3BT%3A29944791",
+        "value": "100629878%3BT%3A29944796",
         "domain": ".facebook.com",
         "hostOnly": false,
         "path": "/",
@@ -71,7 +71,7 @@
         "session": false,
         "firstPartyDomain": "",
         "partitionKey": null,
-        "expirationDate": 1828223510,
+        "expirationDate": 1828223780,
         "storeId": null
     },
     {
@@ -116,7 +116,7 @@
         "session": false,
         "firstPartyDomain": "",
         "partitionKey": null,
-        "expirationDate": 1831247509.654,
+        "expirationDate": 1831247779.254,
         "storeId": null
     },
     {
@@ -136,7 +136,7 @@
     },
     {
         "name": "wl_cbv",
-        "value": "v2%3Bclient_version%3A3386%3Btimestamp%3A1796687510",
+        "value": "v2%3Bclient_version%3A3386%3Btimestamp%3A1796687780",
         "domain": ".facebook.com",
         "hostOnly": false,
         "path": "/",
@@ -146,7 +146,7 @@
         "session": false,
         "firstPartyDomain": "",
         "partitionKey": null,
-        "expirationDate": 1804463510,
+        "expirationDate": 1804463779,
         "storeId": null
     }
 ]
