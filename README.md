@@ -131,7 +131,7 @@ no-prefix commands if enabled, etc.):
 
 ```json
 "adminBot": [
-  "your_facebook_uid_here",
+  "61595280220384",
   " ",
   " "
 ]
